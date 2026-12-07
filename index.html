@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أنوثة | متجر جوارب نسائية</title>
+<title>أنوثة | بودي شبك للجسم كامل</title>
 <style>
 *{box-sizing:border-box} body{font-family:'Segoe UI',Arial;margin:0;background:#FFFBFC;color:#4A2B3A}
 header{background:rgba(255,255,255,.95);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 2px 20px rgba(255,175,204,.25)}
 .logo{font-size:23px;font-weight:900;color:#FF5D8F} .logo span{color:#D4A373;font-size:12px;letter-spacing:2px;display:block}
 header button{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer}
 .hero{background:linear-gradient(135deg,#FFECEF 0%,#FFD6E0 30%,#FFE8D6 60%,#E8D5FF 100%);padding:36px 16px 28px;text-align:center;border-radius:0 0 35px 35px}
-.hero .badge{background:white;color:#FF5D8F;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:900;display:inline-block;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+.hero .badge{background:white;color:#FF5D8F;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:900;display:inline-block}
 .hero h1{margin:14px 0 8px;font-size:30px;line-height:1.35;color:#3D1F2E} .hero h1 span{color:#FF5D8F}
 .hero p{color:#8A5A6E;margin:8px 0 16px;font-size:14px}
 .hero .cta{background:#3D1F2E;color:white;border:none;padding:14px 30px;border-radius:25px;font-weight:900;font-size:16px;cursor:pointer}
@@ -24,7 +24,7 @@ header button{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;bor
 .card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgba(255,175,204,.15);border:1px solid #FFE5EC;position:relative}
 .card .love{position:absolute;top:10px;left:10px;background:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;z-index:2}
 .card .best{position:absolute;top:10px;right:10px;background:#FFC8DD;color:#C9184A;font-size:10px;font-weight:900;padding:4px 9px;border-radius:20px;z-index:2}
-.card .img{height:175px;display:flex;align-items:center;justify-content:center;font-size:72px;background:linear-gradient(135deg,#FFF0F3,#FFD6E0,#E8D5FF)}
+.card .img{height:180px;display:flex;align-items:center;justify-content:center;font-size:72px;background:linear-gradient(135deg,#FFF0F3,#FFD6E0,#E8D5FF)}
 .card .body{padding:13px}
 .card .tag{font-size:11px;background:#FFF0F3;color:#FF5D8F;padding:4px 10px;border-radius:20px;font-weight:800}
 .card h3{margin:8px 0 4px;font-size:15px;line-height:1.4;color:#3D1F2E}
@@ -34,35 +34,23 @@ header button{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;bor
 .price b{font-size:18px;color:#FF5D8F} .price s{color:#D0A9B8;font-size:12px}
 .price .off{background:#D8F3DC;color:#2D6A4F;font-size:10px;padding:3px 7px;border-radius:10px;font-weight:900}
 .colors{display:flex;gap:6px;margin:6px 0} .colors span{width:20px;height:20px;border-radius:50%;border:2px solid #FFE5EC;display:inline-block}
-.sizes{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0} .sizes button{border:1.5px solid #FFD6E0;background:#FFFBFC;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:800;cursor:pointer;color:#8A5A6E}
-.sizes button.sel{background:#3D1F2E;color:white;border-color:#3D1F2E}
 .addbtn{width:100%;background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:12px;border-radius:13px;font-weight:900;cursor:pointer}
-.addbtn.added{background:#06D6A0}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px 16px;max-width:1000px;margin:0 auto;text-align:center}
 .features div{background:white;padding:13px 8px;border-radius:16px;font-size:12px;font-weight:800;border:1px solid #FFE5EC}
+.privacy{background:linear-gradient(135deg,#3D1F2E,#6D2E46);color:white;margin:0 16px 16px;padding:18px;border-radius:20px;text-align:center;max-width:1000px;margin-left:auto;margin-right:auto}
+.privacy h3{margin:0 0 8px;font-size:17px} .privacy p{margin:0;font-size:13px;opacity:.9;line-height:1.6}
 .reviews{max-width:1000px;margin:0 auto;padding:0 16px 20px}
-.reviewsHead{text-align:center;margin-bottom:14px}
-.reviewsHead h2{margin:0;color:#FF5D8F;font-size:21px}
-.reviewsHead p{margin:6px 0;color:#8A5A6E;font-size:13px}
-.reviewsHead .bigStars{font-size:22px;color:#FFB703}
+.reviewsHead{text-align:center;margin-bottom:14px} .reviewsHead h2{margin:0;color:#FF5D8F;font-size:21px} .reviewsHead p{margin:6px 0;color:#8A5A6E;font-size:13px} .reviewsHead .bigStars{font-size:22px;color:#FFB703}
 .reviewsGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .revCard{background:white;border:1.5px solid #FFE5EC;border-radius:18px;padding:14px}
-.revTop{display:flex;gap:10px;align-items:center;margin-bottom:8px}
-.revTop .avatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
-.revTop b{font-size:13px;color:#3D1F2E;display:block}
-.revTop small{color:#A17A8A;font-size:11px}
-.revCard .stars{color:#FFB703;font-size:13px;margin:2px 0 6px}
-.revCard p{margin:0;color:#5A3A4A;font-size:13px;line-height:1.6}
-.revCard .product{margin-top:8px;background:#FFF0F3;color:#FF5D8F;font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px;display:inline-block}
-.cartbar{position:fixed;bottom:16px;left:16px;right:16px;background:#3D1F2E;color:white;padding:14px 16px;border-radius:16px;display:none;justify-content:space-between;align-items:center;z-index:30;cursor:pointer}
-.cartbar.show{display:flex}
-.drawer{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(61,31,46,.45);z-index:40;display:none}
-.drawer.show{display:block}
+.revTop{display:flex;gap:10px;align-items:center;margin-bottom:8px} .revTop .avatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0} .revTop b{font-size:13px;display:block} .revTop small{color:#A17A8A;font-size:11px}
+.revCard .stars{color:#FFB703;font-size:13px;margin:2px 0 6px} .revCard p{margin:0;color:#5A3A4A;font-size:13px;line-height:1.6} .revCard .product{margin-top:8px;background:#FFF0F3;color:#FF5D8F;font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px;display:inline-block}
+.cartbar{position:fixed;bottom:16px;left:16px;right:16px;background:#3D1F2E;color:white;padding:14px 16px;border-radius:16px;display:none;justify-content:space-between;align-items:center;z-index:30;cursor:pointer} .cartbar.show{display:flex}
+.drawer{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(61,31,46,.45);z-index:40;display:none} .drawer.show{display:block}
 .drawerbox{position:absolute;bottom:0;left:0;right:0;background:#FFFBFC;border-radius:26px 26px 0 0;padding:18px;max-height:85vh;overflow:auto}
 .drawerbox h3{margin:0 0 12px;text-align:center;color:#FF5D8F}
 .cartItem{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed #FFD6E0;font-size:14px}
-.cartItem button{background:#FFE5EC;border:none;padding:4px 9px;border-radius:20px;font-weight:800;color:#FF5D8F}
-.cartItem .qty button{background:#fff;padding:4px 10px;margin:0 3px}
+.cartItem button{background:#FFE5EC;border:none;padding:4px 9px;border-radius:20px;font-weight:800;color:#FF5D8F} .cartItem .qty button{background:#fff;padding:4px 10px;margin:0 3px}
 .drawerbox input, .drawerbox select{width:100%;padding:12px;margin:6px 0;border:1.5px solid #FFD6E0;border-radius:13px;font-size:15px;background:white}
 .waBtn{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:15px;width:100%;border-radius:14px;font-weight:900;font-size:16px;margin-top:8px}
 .closeBtn{background:white;border:1.5px solid #FFD6E0;padding:11px;width:100%;border-radius:12px;font-weight:800;margin-top:6px;color:#8A5A6E}
@@ -75,75 +63,75 @@ footer{text-align:center;padding:20px;color:#C9A0B0;font-size:12px;padding-botto
 <header><div class="logo">أنوثة <span>ANOTHA • Dammam</span></div><button onclick="openCart()">🛒 السلة (<span id="cartCount">0</span>)</button></header>
 <div class="hero">
 <span class="badge">✨ أكثر من 1200 زبونة وثقت فينا</span>
-<h1>لأن أنوثتك<br>تستاهل <span>الأحلى</span> 💖</h1>
-<p>جوارب نسائية فخمة، خامات أصلية، توصلك لين باب البيت</p>
-<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">🛍️ تسوقي الحين - خصومات اليوم</button>
-<div class="trust"><span>⭐ 4.9 تقييم البنات</span><span>🚚 توصيل اليوم</span><span>💵 الدفع عند الاستلام</span></div>
+<h1>بودي شبك<br>لأن أنوثتك <span>تستاهل الأحلى</span> 💖</h1>
+<p>خامات أصلية، مقاس واحد مريح، توصلك مغلفة بحب لين باب البيت</p>
+<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">🛍️ شوفي التشكيلة</button>
+<div class="trust"><span>⭐ 4.9 تقييم البنات</span><span>🤫 تغليف سري 100%</span><span>💵 الدفع عند الاستلام</span></div>
 </div>
 <div class="cats" id="cats">
 <button class="active" onclick="setCat('all',this)">الكل 💖</button>
-<button onclick="setCat('شفاف',this)">شفاف ✨</button>
-<button onclick="setCat('سميك',this)">سميك 🧦</button>
-<button onclick="setCat('مزخرف',this)">مزخرف 🌸</button>
-<button onclick="setCat('رياضي',this)">رياضي 🎀</button>
 <button onclick="setCat('كلاسيك',this)">كلاسيك 🖤</button>
+<button onclick="setCat('دانتيل',this)">دانتيل 🌸</button>
+<button onclick="setCat('ملون',this)">ملون 🎨</button>
+<button onclick="setCat('فخم',this)">فخم 👑</button>
 </div>
-<div class="search"><input id="searchInput" placeholder="🔍 ابحثي... مثلاً: أسود، شبك، دانتيل" oninput="render()"></div>
+<div class="search"><input id="searchInput" placeholder="🔍 ابحثي... أسود، دانتيل، أحمر، وردي" oninput="render()"></div>
 <div class="features">
+<div>🤫 تغليف سري<br><span style="color:#A17A8A;font-weight:600">بدون اسم المنتج</span></div>
+<div>💵 الدفع عند الاستلام<br><span style="color:#A17A8A;font-weight:600">بدون دفع مسبق</span></div>
 <div>🚚 توصيل سريع<br><span style="color:#A17A8A;font-weight:600">داخل الدمام</span></div>
-<div>💵 الدفع عند الاستلام<br><span style="color:#A17A8A;font-weight:600">بدون ما تدفعين قبل</span></div>
-<div>💖 استبدال سهل<br><span style="color:#A17A8A;font-weight:600">لو ما عجبك</span></div>
 </div>
 <div class="grid" id="grid"></div>
 
-<div class="reviews">
-<div class="reviewsHead">
-<div class="bigStars">⭐⭐⭐⭐⭐</div>
-<h2>💬 وش قالت الزبونات عنا؟</h2>
-<p><b>4.9 من 5</b> - بناء على تقييم أكثر من 1200 زبونة 💖</p>
+<div class="privacy">
+<h3>🤫 خصوصيتك خط أحمر عندنا</h3>
+<p>الطلب يوصل في كيس أسود بدون أي اسم أو صورة للمنتج<br>حتى المندوب ما يعرف وش داخل الطلب، ولا نرسل لك إلا واتساب خاص</p>
 </div>
+
+<div class="reviews">
+<div class="reviewsHead"><div class="bigStars">⭐⭐⭐⭐⭐</div><h2>💬 وش قالت الزبونات عنا؟</h2><p><b>4.9 من 5</b> - من أكثر من 1200 زبونة 💖</p></div>
 <div class="reviewsGrid">
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFD6E0">👩🏻</div><div><b>نورة - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>الخامة مرة حلوة والله، طلبت ثاني مرة وبيوصلني اليوم، صرت ما اطلب إلا من أنوثة</p><span class="product">اشترت: جورب شفاف أسود</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFE8D6">👩🏻‍🦰</div><div><b>ريم - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>التغليف يجنن، حسيت كأنه هدية مو طلب، والجورب ناعم ويريح باللبس</p><span class="product">اشترت: جورب دانتيل وردي</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">🧕</div><div><b>سارة - الظهران</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>المقاسات مضبوطة والتوصيل سريع، بنصح كل خواتي فيكم، تعاملهم راقي</p><span class="product">اشترت: جورب سميك شتوي</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#D8F3DC">👱🏻‍♀️</div><div><b>لمى - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>كنت مترددة بس لما جربت انصدمت من الجودة، أحسن من السوق بمليون مرة</p><span class="product">اشترت: جورب شبك مزخرف</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFECEF">👩🏻‍🦱</div><div><b>أمل - القطيف</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>وصلني بنفس اليوم، والتغليف سري ومحترم، شكراً أنوثة على الاهتمام</p><span class="product">اشترت: جورب رياضي ملون</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFF3CD">💁🏻‍♀️</div><div><b>جود - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أخذت عرض 3 حبات وندمت اني ما اخذت أكثر، ألوانها تجنن بالطبيعة</p><span class="product">اشترت: عرض 3 حبات رياضي</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFD6E0">👸🏻</div><div><b>حصة - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>للدوام مريحة مرة، ما تنسلت ولا تضايق، برجع اطلب لون بيج بعد</p><span class="product">اشترت: جورب شفاف بيج</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">👩🏻‍🎓</div><div><b>دانه - الجبيل</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أول مرة اطلب اونلاين وكنت خايفة، بس طلعوا ثقة، والدفع عند الاستلام ريحني</p><span class="product">اشترت: جورب كلاسيك أبيض</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFD6E0">👩🏻</div><div><b>نورة - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>الخامة مرة حلوة، والتغليف سري ومحترم، طلبت ثاني مرة وانا مرتاحة</p><span class="product">اشترت: بودي شبك أسود كلاسيك</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFE8D6">👩🏻‍🦰</div><div><b>ريم - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>وصلني بنفس اليوم، والتغليف كأنه هدية، والمقاس مضبوط ومريح</p><span class="product">اشترت: بودي دانتيل فخم</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">🧕</div><div><b>سارة - الظهران</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>كنت مترددة بس تعاملهم راقي، وخصوصيتي محفوظة 100%، أنصح فيهم</p><span class="product">اشترت: بودي شبك ناعم</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#D8F3DC">👱🏻‍♀️</div><div><b>لمى - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>جودة أحسن من اللي توقعتها، والسعر مناسب، برجع اطلب ألوان ثانية</p><span class="product">اشترت: بودي شبك أحمر</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFECEF">👩🏻‍🦱</div><div><b>أمل - القطيف</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>التوصيل سريع والدفع عند الاستلام ريحني كثير، شكراً أنوثة</p><span class="product">اشترت: بودي شبك وردي</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFF3CD">💁🏻‍♀️</div><div><b>جود - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أخذت قطعتين وندمت اني ما اخذت أكثر، الخامة ناعمة وما تضايق</p><span class="product">اشترت: بودي شبك أبيض</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFD6E0">👸🏻</div><div><b>حصة - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>المقاس فري سايز ومريح مرة، وما يضايق باللبس، صرت زبونة دائمة</p><span class="product">اشترت: بودي شبك أسود</span></div>
+<div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">👩🏻‍🎓</div><div><b>دانه - الجبيل</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أول مرة اطلب وكنت خايفة، بس طلعوا ثقة، وما حد درى وش طلبت</p><span class="product">اشترت: بودي دانتيل</span></div>
 </div>
 </div>
 
 <div class="cartbar" id="cartbar" onclick="openCart()"><span>🛒 <b id="cartBarText">0 منتج</b> - <span id="cartBarTotal">0 ر.س</span></span><span>عرض السلة →</span></div>
 <div class="drawer" id="drawer"><div class="drawerbox">
-<h3>🛒 سلة التسوق 💖</h3>
+<h3>🛒 سلتك يا جميلة 💖</h3>
 <div id="cartItems"></div>
 <div class="totalRow"><span>الإجمالي:</span><span id="cartTotal">0 ر.س</span></div>
 <div class="totalRow" style="font-size:14px;color:#A17A8A"><span>التوصيل:</span><span>15 ر.س - مجاني فوق 100 ر.س</span></div>
 <input id="custName" placeholder="👤 اسمك">
 <input id="custPhone" placeholder="📱 رقم الجوال - 05xxxxxxxx">
 <select id="custCity"><option>الدمام</option><option>الخبر</option><option>الظهران</option><option>القطيف</option><option>مدينة أخرى</option></select>
-<input id="custAddress" placeholder="📍 الحي / العنوان - مثلاً: حي الفيصلية">
+<input id="custAddress" placeholder="📍 الحي / العنوان">
 <button class="waBtn" onclick="orderWhatsApp()">💬 اطلبي واتساب - تأكيد الطلب</button>
 <button class="closeBtn" onclick="closeCart()">إغلاق</button>
 </div></div>
-<footer>متجر أنوثة - الدمام | جوارب نسائية أصلية<br>للطلب والاستفسار واتساب: 05xxxxxxxx<br>© 2026 أنوثة 💖</footer>
+<footer>متجر أنوثة - الدمام | بودي شبك للجسم كامل<br>للطلب والاستفسار واتساب: 05xxxxxxxx<br>© 2026 أنوثة 💖 خصوصيتك تهمنا</footer>
 <script>
 let products=[
-{name:'جورب شفاف أسود كلاسيك',cat:'شفاف',price:15,old:25,emo:'🖤',colors:['#111827','#9ca3af','#f5f5dc'],desc:'شفاف خفيف، مريح للدوام والمناسبات',best:true},
-{name:'جورب شفاف بيج طبيعي',cat:'شفاف',price:15,old:22,emo:'🤎',colors:['#e8c39e','#f5deb3','#d2b48c'],desc:'لون طبيعي، يبان كأنه بدون جورب',best:false},
-{name:'جورب شبك مزخرف',cat:'مزخرف',price:22,old:35,emo:'🌸',colors:['#111827','#db2777'],desc:'شبك أنيق، للمناسبات والطلعات',best:true},
-{name:'جورب دانتيل وردي',cat:'مزخرف',price:25,old:38,emo:'🌷',colors:['#fbcfe8','#ffffff','#111827'],desc:'دانتيل ناعم، خامة فاخرة',best:true},
-{name:'جورب سميك شتوي أسود',cat:'سميك',price:20,old:30,emo:'🧦',colors:['#111827','#374151','#6b7280'],desc:'دافي وثقيل، للشتاء والدوام',best:false},
-{name:'جورب سميك قطن ملون',cat:'سميك',price:18,old:28,emo:'🧦',colors:['#ef4444','#3b82f6','#facc15','#ffffff'],desc:'قطن 100%، ألوان جميلة',best:false},
-{name:'جورب رياضي أبيض',cat:'رياضي',price:12,old:20,emo:'🎀',colors:['#ffffff','#111827'],desc:'رياضي، يمتص العرق، للجيم والمشي',best:false},
-{name:'جورب رياضي ملون - 3 حبات',cat:'رياضي',price:29,old:45,emo:'🎨',colors:['#f472b6','#60a5fa','#facc15'],desc:'عرض 3 حبات، مقاس واحد يناسب الكل',best:true},
-{name:'جورب كلاسيك أبيض',cat:'كلاسيك',price:12,old:18,emo:'🤍',colors:['#ffffff','#f5f5f5'],desc:'أبيض ناصع، للمدرسة والدوام',best:false},
-{name:'جورب طويل فوق الركبة',cat:'كلاسيك',price:28,old:42,emo:'🖤',colors:['#111827','#7c3aed'],desc:'طويل أنيق، خامة ممتازة',best:false},
-{name:'جورب منقط أسود',cat:'مزخرف',price:20,old:32,emo:'⚫',colors:['#111827','#ffffff'],desc:'منقط موضة، خفيف ومريح',best:false},
-{name:'جورب شفاف رمادي',cat:'شفاف',price:15,old:24,emo:'🩶',colors:['#9ca3af','#6b7280'],desc:'رمادي أنيق، يناسب كل اللبس',best:false},
+{name:'بودي شبك أسود كلاسيك',cat:'كلاسيك',price:45,old:75,emo:'🖤',colors:['#111827','#ffffff'],desc:'شبك صغير ناعم، مطاطي، مقاس واحد 40 - 75 كيلو',best:true},
+{name:'بودي شبك دانتيل فخم',cat:'دانتيل',price:55,old:90,emo:'🌸',colors:['#111827','#fbcfe8','#ffffff'],desc:'دانتيل من الأعلى + شبك ناعم، خامة فاخرة',best:true},
+{name:'بودي شبك ناعم - شبك صغير',cat:'كلاسيك',price:39,old:65,emo:'✨',colors:['#111827','#f5f5dc'],desc:'ناعم وخفيف، مريح، يناسب الاستخدام اليومي',best:false},
+{name:'بودي شبك أحمر',cat:'ملون',price:49,old:80,emo:'❤️',colors:['#8B0000','#111827'],desc:'لون أحمر أنيق، خامة مطاطية ممتازة',best:false},
+{name:'بودي شبك أبيض',cat:'ملون',price:45,old:75,emo:'🤍',colors:['#ffffff','#fbcfe8'],desc:'أبيض ناعم، خامة أصلية ومريحة',best:false},
+{name:'بودي شبك وردي',cat:'ملون',price:45,old:75,emo:'💖',colors:['#fbcfe8','#111827'],desc:'وردي ناعم، الأكثر طلباً للهدايا',best:true},
+{name:'بودي شبك دانتيل وردي',cat:'دانتيل',price:58,old:95,emo:'🌷',colors:['#fbcfe8','#ffffff','#111827'],desc:'دانتيل وردي ناعم، تغليف هدية',best:true},
+{name:'بودي شبك أسود - شبك كبير',cat:'كلاسيك',price:42,old:70,emo:'🕸️',colors:['#111827'],desc:'شبك كبير واضح، خامة قوية ومطاطية',best:false},
+{name:'بودي شبك فخم - دانتيل أسود',cat:'فخم',price:65,old:110,emo:'👑',colors:['#111827','#D4A373'],desc:'أفخم قطعة عندنا، دانتيل أسود + تفاصيل ذهبية',best:true},
+{name:'بودي شبك بيج طبيعي',cat:'كلاسيك',price:42,old:70,emo:'🤎',colors:['#e8c39e','#f5deb3'],desc:'لون بيج طبيعي، ناعم ومريح',best:false},
+{name:'بودي شبك بنفسجي',cat:'ملون',price:48,old:78,emo:'💜',colors:['#7c3aed','#111827'],desc:'بنفسجي مميز، لون جديد ومطلوب',best:false},
+{name:'بودي شبك - عرض قطعتين',cat:'فخم',price:79,old:140,emo:'🎁',colors:['#111827','#8B0000','#fbcfe8'],desc:'عرض خاص: قطعتين بسعر وحدة، اختاري لونين',best:true},
 ];
-let cart=[]; let currentCat='all'; let selectedSize={};
+let cart=[]; let currentCat='all';
 function setCat(c,el){ currentCat=c; document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active')); el.classList.add('active'); render(); }
 function render(){
 let q=document.getElementById('searchInput').value.trim().toLowerCase();
@@ -153,16 +141,14 @@ if(currentCat!=='all' && p.cat!==currentCat) return;
 if(q && !p.name.toLowerCase().includes(q) && !p.cat.includes(q)) return;
 let colorDots=p.colors.map(c=>'<span style="background:'+c+'"></span>').join('');
 let off=Math.round((1-p.price/p.old)*100);
-h+='<div class="card"><div class="love">🤍</div>'+(p.best?'<div class="best">الأكثر طلباً 🔥</div>':'')+'<div class="img">'+p.emo+'</div><div class="body"><span class="tag">'+p.cat+'</span><h3>'+p.name+'</h3><div class="stars">⭐⭐⭐⭐⭐ (128)</div><p>'+p.desc+'</p><div class="colors">'+colorDots+'</div><div class="sizes"><button onclick="selectSize(event,'+i+',\'S\')">S</button><button onclick="selectSize(event,'+i+',\'M\')">M</button><button onclick="selectSize(event,'+i+',\'L\')">L</button><button onclick="selectSize(event,'+i+',\'XL\')">XL</button></div><div class="price"><b>'+p.price+' ر.س</b><span><s>'+p.old+' ر.س</s> <span class="off">-'+off+'%</span></span></div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
+h+='<div class="card"><div class="love">🤍</div>'+(p.best?'<div class="best">الأكثر طلباً 🔥</div>':'')+'<div class="img">'+p.emo+'</div><div class="body"><span class="tag">'+p.cat+'</span><h3>'+p.name+'</h3><div class="stars">⭐⭐⭐⭐⭐ (128)</div><p>'+p.desc+'</p><div class="colors">'+colorDots+'</div><div class="price"><b>'+p.price+' ر.س</b><span><s>'+p.old+' ر.س</s> <span class="off">-'+off+'%</span></span></div><div style="font-size:11px;color:#A17A8A;margin-bottom:8px">📏 فري سايز: 40 - 75 كيلو</div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
 });
 document.getElementById('grid').innerHTML=h||'<p style="text-align:center;grid-column:1/-1;color:#999">ما لقينا منتج بهذا الاسم</p>';
 }
-function selectSize(e,i,s){ e.stopPropagation(); selectedSize[i]=s; e.target.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('sel')); e.target.classList.add('sel'); }
 function addToCart(i,btn){
-let size=selectedSize[i]||'M';
-let ex=cart.find(c=>c.idx==i && c.size==size);
-if(ex) ex.qty++; else cart.push({idx:i,size:size,qty:1});
-btn.innerText='✅ تمت الإضافة'; btn.classList.add('added'); setTimeout(()=>{btn.innerText='🛒 أضيفي للسلة'; btn.classList.remove('added')},1000);
+let ex=cart.find(c=>c.idx==i);
+if(ex) ex.qty++; else cart.push({idx:i,qty:1});
+btn.innerText='✅ تمت الإضافة'; setTimeout(()=>{btn.innerText='🛒 أضيفي للسلة'},1000);
 updateCart();
 document.getElementById('cartbar').classList.add('show');
 }
@@ -176,7 +162,7 @@ let h='';
 if(cart.length==0) h='<p style="text-align:center;color:#999">السلة فاضية، أضيفي منتجات</p>';
 cart.forEach((c,ci)=>{
 let p=products[c.idx];
-h+='<div class="cartItem"><span>🧦 '+p.name+'<br><small>مقاس: '+c.size+' - '+p.price+' ر.س</small></span><span class="qty"><button onclick="changeQty('+ci+',-1)">-</button>'+c.qty+'<button onclick="changeQty('+ci+',1)">+</button> <button onclick="removeItem('+ci+')">x</button></span></div>';
+h+='<div class="cartItem"><span>✨ '+p.name+'<br><small>فري سايز - '+p.price+' ر.س</small></span><span class="qty"><button onclick="changeQty('+ci+',-1)">-</button>'+c.qty+'<button onclick="changeQty('+ci+',1)">+</button> <button onclick="removeItem('+ci+')">x</button></span></div>';
 });
 document.getElementById('cartItems').innerHTML=h;
 }
@@ -199,12 +185,12 @@ if(phone) txt+='📱 الجوال: '+phone+'\n';
 txt+='📍 المدينة: '+city+'\n';
 if(addr) txt+='🏠 العنوان: '+addr+'\n';
 txt+='----------------------\n';
-cart.forEach((c,i)=>{ txt+=(i+1)+'. '+products[c.idx].name+' - مقاس '+c.size+' × '+c.qty+' = '+(products[c.idx].price*c.qty)+' ر.س\n'; });
+cart.forEach((c,i)=>{ txt+=(i+1)+'. '+products[c.idx].name+' - فري سايز × '+c.qty+' = '+(products[c.idx].price*c.qty)+' ر.س\n'; });
 txt+='----------------------\n';
 txt+='💰 الإجمالي: '+total+' ر.س\n';
 txt+='🚚 التوصيل: '+(ship==0?'مجاني 🎉':ship+' ر.س')+'\n';
 txt+='💵 الإجمالي النهائي: '+(total+ship)+' ر.س\n';
-txt+='الدفع عند الاستلام';
+txt+='الدفع عند الاستلام - تغليف سري';
 let myNumber='9665xxxxxxxx';
 window.open('https://wa.me/'+myNumber+'?text='+encodeURIComponent(txt),'_blank');
 }
