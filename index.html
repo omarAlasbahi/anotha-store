@@ -3,73 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أنوثة | متجر جوارب نسائية</title>
+<title>أنوثة | لأنك تستاهلين الأجمل 💖</title>
 <style>
-*{box-sizing:border-box} body{font-family:'Segoe UI',Arial;margin:0;background:#FFFBFC;color:#4A2B3A}
-header{background:rgba(255,255,255,.95);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 2px 20px rgba(255,175,204,.25);backdrop-filter:blur(10px)}
-.logo{font-size:23px;font-weight:900;color:#FF5D8F} .logo span{color:#D4A373;font-size:12px;letter-spacing:2px;display:block}
-header button{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 15px rgba(255,93,143,.35)}
-.hero{background:linear-gradient(135deg,#FFECEF 0%,#FFD6E0 30%,#FFE8D6 60%,#E8D5FF 100%);padding:36px 16px 28px;text-align:center;border-radius:0 0 35px 35px;position:relative}
-.hero .badge{background:white;color:#FF5D8F;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:900;box-shadow:0 3px 10px rgba(0,0,0,.06);display:inline-block}
-.hero h1{margin:14px 0 8px;font-size:30px;line-height:1.35;color:#3D1F2E} .hero h1 span{color:#FF5D8F}
-.hero p{color:#8A5A6E;margin:8px 0 16px;font-size:14px}
-.hero .cta{background:#3D1F2E;color:white;border:none;padding:14px 30px;border-radius:25px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 8px 20px rgba(61,31,46,.25)}
-.hero .trust{display:flex;justify-content:center;gap:12px;margin-top:16px;font-size:11px;font-weight:800;color:#8A5A6E}
-.hero .trust span{background:rgba(255,255,255,.8);padding:6px 10px;border-radius:20px}
-.cats{display:flex;gap:8px;overflow:auto;padding:14px 16px;position:sticky;top:58px;background:#FFFBFC;z-index:10}
-.cats button{white-space:nowrap;border:1.5px solid #FFD6E0;background:white;padding:9px 16px;border-radius:20px;font-weight:800;cursor:pointer;color:#8A5A6E}
-.cats button.active{background:#FF5D8F;color:white;border-color:#FF5D8F;box-shadow:0 4px 12px rgba(255,93,143,.35)}
-.search{padding:0 16px} .search input{width:100%;padding:13px 16px;border:1.5px solid #FFD6E0;border-radius:16px;font-size:15px;background:white;outline:none;box-shadow:0 2px 10px rgba(255,175,204,.1)}
+*{box-sizing:border-box} body{font-family:'Segoe UI',Arial;margin:0;background:#FFF9FB;color:#3D2A35}
+header{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 2px 20px rgba(255,200,221,.35);border-bottom:1px solid #FFEBF2}
+.logo{font-size:23px;font-weight:900;color:#B56576} .logo span{color:#E8B4B8;font-size:13px;letter-spacing:2px}
+header button{background:linear-gradient(135deg,#FFAFCC,#FFC8DD);color:#5A2A3A;border:none;padding:10px 16px;border-radius:20px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(255,175,204,.4)}
+.hero{background:linear-gradient(135deg,#FFF0F5 0%,#FFEBF2 30%,#FFC8DD 60%,#CDB4DB 100%);padding:36px 16px 28px;text-align:center;border-radius:0 0 35px 35px;position:relative}
+.hero .badge{background:white;color:#B56576;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:900;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+.hero h1{margin:14px 0 8px;font-size:29px;line-height:1.35;color:#3D2A35} .hero h1 span{color:#B56576}
+.hero p{color:#7A5A6A;margin:0 0 16px;font-size:15px;line-height:1.6}
+.hero .cta{background:#3D2A35;color:white;border:none;padding:14px 28px;border-radius:25px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 8px 20px rgba(61,42,53,.25)}
+.hero .trust{display:flex;justify-content:center;gap:14px;margin-top:16px;font-size:12px;font-weight:800;color:#7A5A6A}
+.cats{display:flex;gap:8px;overflow:auto;padding:14px 16px;position:sticky;top:58px;background:#FFF9FB;z-index:10}
+.cats button{white-space:nowrap;border:1.5px solid #FFC8DD;background:white;padding:9px 16px;border-radius:20px;font-weight:800;cursor:pointer;color:#7A5A6A}
+.cats button.active{background:#FFAFCC;color:#5A2A3A;border-color:#FFAFCC;box-shadow:0 4px 12px rgba(255,175,204,.4)}
+.search{padding:0 16px} .search input{width:100%;padding:13px 14px;border:1.5px solid #FFC8DD;border-radius:16px;font-size:15px;background:white;outline:none}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:16px;max-width:1000px;margin:0 auto}
-.card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgba(255,175,204,.15);border:1px solid #FFE5EC;position:relative}
-.card .love{position:absolute;top:10px;left:10px;background:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.08);cursor:pointer}
-.card .best{position:absolute;top:10px;right:10px;background:#FFC8DD;color:#C9184A;font-size:10px;font-weight:900;padding:4px 9px;border-radius:20px;z-index:2}
-.card .img{height:175px;display:flex;align-items:center;justify-content:center;font-size:72px;background:linear-gradient(135deg,#FFF0F3,#FFD6E0,#E8D5FF)}
-.card .body{padding:13px}
-.card .tag{font-size:11px;background:#FFF0F3;color:#FF5D8F;padding:4px 10px;border-radius:20px;font-weight:800}
-.card h3{margin:8px 0 4px;font-size:15px;line-height:1.4;color:#3D1F2E}
-.card .stars{color:#FFB703;font-size:12px;margin:4px 0}
-.card p{margin:0;color:#A17A8A;font-size:12px}
-.price{display:flex;justify-content:space-between;align-items:center;margin:10px 0}
-.price b{font-size:18px;color:#FF5D8F} .price s{color:#D0A9B8;font-size:12px}
-.price .off{background:#D8F3DC;color:#2D6A4F;font-size:10px;padding:3px 7px;border-radius:10px;font-weight:900}
+.card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgba(255,200,221,.22);border:1px solid #FFEBF2;position:relative}
+.card .love{position:absolute;top:10px;left:10px;background:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.08);z-index:2}
+.card .img{height:170px;display:flex;align-items:center;justify-content:center;font-size:70px;background:linear-gradient(135deg,#FFF0F5,#FFEBF2,#FDE2E4)}
+.card .body{padding:12px}
+.card .tag{font-size:11px;background:#FFEBF2;color:#B56576;padding:4px 10px;border-radius:20px;font-weight:800}
+.card .best{font-size:11px;background:#CDB4DB;color:white;padding:4px 8px;border-radius:20px;font-weight:800;margin-right:4px}
+.card h3{margin:8px 0 4px;font-size:15px;line-height:1.4}
+.card p{margin:0;color:#9A7B8A;font-size:12px}
+.stars{color:#FFB703;font-size:12px;margin:6px 0}
+.price{display:flex;justify-content:space-between;align-items:center;margin:8px 0}
+.price b{font-size:17px;color:#B56576} .price s{color:#D0A9B8;font-size:12px}
 .colors{display:flex;gap:6px;margin:6px 0} .colors span{width:20px;height:20px;border-radius:50%;border:2px solid #FFE5EC;display:inline-block}
-.sizes{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0} .sizes button{border:1.5px solid #FFD6E0;background:#FFFBFC;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:800;cursor:pointer;color:#8A5A6E}
-.sizes button.sel{background:#3D1F2E;color:white;border-color:#3D1F2E}
-.addbtn{width:100%;background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:12px;border-radius:13px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(255,93,143,.25)}
-.addbtn.added{background:#06D6A0}
+.sizes{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0} .sizes button{border:1.5px solid #FFC8DD;background:#FFF9FB;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:800;cursor:pointer;color:#7A5A6A}
+.sizes button.sel{background:#B56576;color:white;border-color:#B56576}
+.addbtn{width:100%;background:#3D2A35;color:white;border:none;padding:11px;border-radius:12px;font-weight:800;cursor:pointer}
+.addbtn.added{background:#FFAFCC;color:#5A2A3A}
+.why{max-width:1000px;margin:0 auto;padding:0 16px 16px} .why h2{text-align:center;font-size:19px;color:#B56576}
+.whyBox{display:grid;grid-template-columns:1fr 1fr;gap:10px} .whyBox div{background:white;padding:14px;border-radius:16px;text-align:center;font-size:13px;font-weight:800;border:1px solid #FFEBF2} .whyBox div span{display:block;font-size:22px;margin-bottom:6px}
+.reviews{max-width:1000px;margin:0 auto;padding:0 16px 16px} .reviews h2{text-align:center;font-size:19px;color:#B56576}
+.rev{background:white;padding:14px;border-radius:16px;margin-bottom:10px;border:1px solid #FFEBF2;font-size:13px;line-height:1.6} .rev b{color:#B56576}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px 16px;max-width:1000px;margin:0 auto;text-align:center}
-.features div{background:white;padding:13px 8px;border-radius:16px;font-size:12px;font-weight:800;border:1px solid #FFE5EC;color:#3D1F2E}
-.reviews{background:white;margin:0 16px 16px;padding:16px;border-radius:18px;border:1px solid #FFE5EC;max-width:1000px;margin-left:auto;margin-right:auto}
-.reviews h3{margin:0 0 10px;text-align:center;color:#FF5D8F;font-size:16px}
-.reviews .r{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed #FFD6E0;font-size:13px}
-.reviews .r:last-child{border:none}
-.reviews .avatar{width:38px;height:38px;background:#FFD6E0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
-.cartbar{position:fixed;bottom:16px;left:16px;right:16px;background:#3D1F2E;color:white;padding:14px 16px;border-radius:16px;display:none;justify-content:space-between;align-items:center;z-index:30;box-shadow:0 10px 25px rgba(0,0,0,.25);cursor:pointer}
+.features div{background:white;padding:12px;border-radius:16px;font-size:12px;font-weight:800;border:1px solid #FFEBF2}
+.cartbar{position:fixed;bottom:16px;left:16px;right:16px;background:#3D2A35;color:white;padding:14px 16px;border-radius:16px;display:none;justify-content:space-between;align-items:center;z-index:30;box-shadow:0 10px 25px rgba(0,0,0,.25);cursor:pointer}
 .cartbar.show{display:flex}
-.drawer{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(61,31,46,.45);z-index:40;display:none}
+.drawer{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(61,42,53,.45);z-index:40;display:none}
 .drawer.show{display:block}
-.drawerbox{position:absolute;bottom:0;left:0;right:0;background:#FFFBFC;border-radius:26px 26px 0 0;padding:18px;max-height:85vh;overflow:auto}
-.drawerbox h3{margin:0 0 12px;text-align:center;color:#FF5D8F}
-.cartItem{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed #FFD6E0;font-size:14px}
-.cartItem button{background:#FFE5EC;border:none;padding:4px 9px;border-radius:20px;font-weight:800;color:#FF5D8F}
-.cartItem .qty button{background:#fff;padding:4px 10px;margin:0 3px}
-.drawerbox input, .drawerbox select{width:100%;padding:12px;margin:6px 0;border:1.5px solid #FFD6E0;border-radius:13px;font-size:15px;background:white}
-.waBtn{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;border:none;padding:15px;width:100%;border-radius:14px;font-weight:900;font-size:16px;margin-top:8px;box-shadow:0 6px 18px rgba(255,93,143,.3)}
-.closeBtn{background:white;border:1.5px solid #FFD6E0;padding:11px;width:100%;border-radius:12px;font-weight:800;margin-top:6px;color:#8A5A6E}
-.totalRow{display:flex;justify-content:space-between;font-weight:900;font-size:17px;padding:10px 0;color:#3D1F2E}
+.drawerbox{position:absolute;bottom:0;left:0;right:0;background:#FFF9FB;border-radius:24px 24px 0 0;padding:18px;max-height:85vh;overflow:auto}
+.drawerbox h3{margin:0 0 12px;text-align:center;color:#B56576}
+.cartItem{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed #FFC8DD;font-size:14px}
+.cartItem button{background:#FFE5EC;border:none;padding:4px 9px;border-radius:20px;font-weight:800;color:#B56576}
+.drawerbox input, .drawerbox select{width:100%;padding:11px;margin:6px 0;border:1.5px solid #FFC8DD;border-radius:12px;font-size:15px;background:white}
+.waBtn{background:linear-gradient(135deg,#FFAFCC,#FF8FAB);color:#5A2A3A;border:none;padding:14px;width:100%;border-radius:13px;font-weight:900;font-size:16px;margin-top:8px}
+.closeBtn{background:white;border:1.5px solid #FFC8DD;padding:11px;width:100%;border-radius:12px;font-weight:800;margin-top:6px;color:#7A5A6A}
+.totalRow{display:flex;justify-content:space-between;font-weight:900;font-size:17px;padding:10px 0}
 footer{text-align:center;padding:20px;color:#C9A0B0;font-size:12px;padding-bottom:90px}
-@media(min-width:700px){ .grid{grid-template-columns:repeat(4,1fr)} .hero h1{font-size:38px} .cartbar{max-width:400px;margin:0 auto} .drawerbox{max-width:500px;margin:0 auto;left:0;right:0} }
+@media(min-width:700px){ .grid{grid-template-columns:repeat(4,1fr)} .hero h1{font-size:36px} .cartbar{max-width:400px;margin:0 auto} .drawerbox{max-width:500px;margin:0 auto} .whyBox{grid-template-columns:repeat(4,1fr)} }
 </style>
 </head>
 <body>
-<header><div class="logo">أنوثة <span>ANOTHA • Dammam</span></div><button onclick="openCart()">🛒 السلة (<span id="cartCount">0</span>)</button></header>
+<header><div class="logo">💖 أنوثة <span>ANOTHA</span></div><div style="font-size:12px;color:#B56576;font-weight:800">الدمام 📍</div><button onclick="openCart()">🛒 السلة (<span id="cartCount">0</span>)</button></header>
 <div class="hero">
-<span class="badge">✨ أكثر من 1200 زبونة وثقت فينا</span>
-<h1>لأن أنوثتك<br>تستاهل <span>الأحلى</span> 💖</h1>
-<p>جوارب نسائية فخمة، خامات أصلية، توصلك لين باب البيت</p>
-<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">🛍️ تسوقي الحين - خصومات اليوم</button>
-<div class="trust"><span>⭐ 4.9 تقييم البنات</span><span>🚚 توصيل اليوم</span><span>💵 الدفع عند الاستلام</span></div>
+<span class="badge">✨ أكثر من 500 بنت طلبت منا</span>
+<h1>لأنك تستاهلين<br><span>الراحة والأنوثة</span> مع بعض</h1>
+<p>جوارب ناعمة، خامات أصلية، ومقاسات تناسبك<br>توصلك مغلفة بحب لين باب بيتك 💌</p>
+<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">🛍️ شوفي التشكيلة</button>
+<div class="trust"><span>⭐ 4.9 تقييم البنات</span><span>🚚 توصيل سريع</span><span>💵 دفع عند الاستلام</span></div>
 </div>
 <div class="cats" id="cats">
 <button class="active" onclick="setCat('all',this)">الكل 💖</button>
@@ -79,32 +75,42 @@ footer{text-align:center;padding:20px;color:#C9A0B0;font-size:12px;padding-botto
 <button onclick="setCat('رياضي',this)">رياضي 🎀</button>
 <button onclick="setCat('كلاسيك',this)">كلاسيك 🖤</button>
 </div>
-<div class="search"><input id="searchInput" placeholder="🔍 ابحثي... مثلاً: أسود، شبك، دانتيل" oninput="render()"></div>
-<div class="features">
-<div>🚚 توصيل سريع<br><span style="color:#A17A8A;font-weight:600">داخل الدمام</span></div>
-<div>💵 الدفع عند الاستلام<br><span style="color:#A17A8A;font-weight:600">بدون ما تدفعين قبل</span></div>
-<div>💖 استبدال سهل<br><span style="color:#A17A8A;font-weight:600">لو ما عجبك</span></div>
-</div>
+<div class="search"><input id="searchInput" placeholder="🔍 دوري على اللي يجنن... أسود، شبك، وردي" oninput="render()"></div>
 <div class="grid" id="grid"></div>
-<div class="reviews"><h3>💬 وش قالت البنات عنا؟</h3>
-<div class="r"><div class="avatar">👩🏻</div><div><b>نورة - الدمام ⭐⭐⭐⭐⭐</b><br>الخامة مرة حلوة والله، طلبت ثاني مرة وبيوصلني اليوم</div></div>
-<div class="r"><div class="avatar">👩🏻‍🦰</div><div><b>ريم - الخبر ⭐⭐⭐⭐⭐</b><br>التغليف يجنن، حسيت كأنه هدية مو طلب، شكرا أنوثة 💖</div></div>
-<div class="r"><div class="avatar">🧕</div><div><b>سارة - الظهران ⭐⭐⭐⭐⭐</b><br>المقاسات مضبوطة والتوصيل سريع، بنصح كل خواتي فيكم</div></div>
+<div class="why">
+<h2>ليه البنات يحبون أنوثة؟ 💖</h2>
+<div class="whyBox">
+<div><span>🧶</span>خامة ناعمة<br>ما تحسسين فيها</div>
+<div><span>🎀</span>تغليف أنيق<br>كأنها هدية لك</div>
+<div><span>📏</span>مقاسات مضبوطة<br>ما تشيلين هم</div>
+<div><span>🤫</span>تغليف سري<br>خصوصيتك أهم شي</div>
+</div>
+</div>
+<div class="reviews">
+<h2>وش قالت البنات عنا؟ 💬</h2>
+<div class="rev">⭐⭐⭐⭐⭐<br><b>نورة - الدمام:</b> "طلبت 3 مرات، الخامة تجنن، والتغليف يفتح النفس، صرت ما اطلب إلا منهم"</div>
+<div class="rev">⭐⭐⭐⭐⭐<br><b>ريم - الخبر:</b> "وصلني بنفس اليوم، والجوارب أريح من اللي بالسوق، أنصح فيه بقوة"</div>
+<div class="rev">⭐⭐⭐⭐⭐<br><b>سارة - الظهران:</b> "كنت مترددة بس لما جربت، صرت أطلب لأخواتي بعد، تعاملهم راقي"</div>
+</div>
+<div class="features">
+<div>🚚 توصيل سريع<br><span style="color:#9A7B8A;font-weight:600">داخل الدمام</span></div>
+<div>💵 الدفع عند الاستلام<br><span style="color:#9A7B8A;font-weight:600">نقدي أو شبكة</span></div>
+<div>💖 استبدال سهل<br><span style="color:#9A7B8A;font-weight:600">خلال 3 أيام</span></div>
 </div>
 <div class="cartbar" id="cartbar" onclick="openCart()"><span>🛒 <b id="cartBarText">0 منتج</b> - <span id="cartBarTotal">0 ر.س</span></span><span>عرض السلة →</span></div>
 <div class="drawer" id="drawer"><div class="drawerbox">
-<h3>🛒 سلة التسوق 💖</h3>
+<h3>🛒 سلتك يا جميلة 💖</h3>
 <div id="cartItems"></div>
 <div class="totalRow"><span>الإجمالي:</span><span id="cartTotal">0 ر.س</span></div>
-<div class="totalRow" style="font-size:14px;color:#A17A8A"><span>التوصيل:</span><span>15 ر.س - مجاني فوق 100 ر.س</span></div>
+<div class="totalRow" style="font-size:14px;color:#9A7B8A"><span>التوصيل:</span><span>15 ر.س - مجاني فوق 100 ر.س</span></div>
 <input id="custName" placeholder="👤 اسمك">
 <input id="custPhone" placeholder="📱 رقم الجوال - 05xxxxxxxx">
 <select id="custCity"><option>الدمام</option><option>الخبر</option><option>الظهران</option><option>القطيف</option><option>مدينة أخرى</option></select>
-<input id="custAddress" placeholder="📍 الحي / العنوان - مثلاً: حي الفيصلية">
+<input id="custAddress" placeholder="📍 الحي / العنوان">
 <button class="waBtn" onclick="orderWhatsApp()">💬 اطلبي واتساب - تأكيد الطلب</button>
 <button class="closeBtn" onclick="closeCart()">إغلاق</button>
 </div></div>
-<footer>متجر أنوثة - الدمام | جوارب نسائية أصلية<br>للطلب والاستفسار واتساب: 05xxxxxxxx<br>© 2026 أنوثة 💖</footer>
+<footer>متجر أنوثة - الدمام | جوارب نسائية أصلية<br>للطلب والاستفسار واتساب: 05xxxxxxxx<br>© 2026 أنوثة 💖 صُنع بحب للبنات</footer>
 <script>
 let products=[
 {name:'جورب شفاف أسود كلاسيك',cat:'شفاف',price:15,old:25,emo:'🖤',colors:['#111827','#9ca3af','#f5f5dc'],desc:'شفاف خفيف، مريح للدوام والمناسبات',best:true},
@@ -129,8 +135,7 @@ products.forEach((p,i)=>{
 if(currentCat!=='all' && p.cat!==currentCat) return;
 if(q && !p.name.toLowerCase().includes(q) && !p.cat.includes(q)) return;
 let colorDots=p.colors.map(c=>'<span style="background:'+c+'"></span>').join('');
-let off=Math.round((1-p.price/p.old)*100);
-h+='<div class="card"><div class="love">🤍</div>'+(p.best?'<div class="best">الأكثر طلباً 🔥</div>':'')+'<div class="img">'+p.emo+'</div><div class="body"><span class="tag">'+p.cat+'</span><h3>'+p.name+'</h3><div class="stars">⭐⭐⭐⭐⭐ (128)</div><p>'+p.desc+'</p><div class="colors">'+colorDots+'</div><div class="sizes"><button onclick="selectSize(event,'+i+',\'S\')">S</button><button onclick="selectSize(event,'+i+',\'M\')">M</button><button onclick="selectSize(event,'+i+',\'L\')">L</button><button onclick="selectSize(event,'+i+',\'XL\')">XL</button></div><div class="price"><b>'+p.price+' ر.س</b><span><s>'+p.old+' ر.س</s> <span class="off">-'+off+'%</span></span></div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
+h+='<div class="card"><div class="love">🤍</div><div class="img">'+p.emo+'</div><div class="body">'+(p.best?'<span class="best">الأكثر طلباً 🔥</span>':'')+'<span class="tag">'+p.cat+'</span><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="stars">⭐⭐⭐⭐⭐ (128)</div><div class="colors">'+colorDots+'</div><div class="sizes"><button onclick="selectSize(event,'+i+',\'S\')">S</button><button onclick="selectSize(event,'+i+',\'M\')">M</button><button onclick="selectSize(event,'+i+',\'L\')">L</button><button onclick="selectSize(event,'+i+',\'XL\')">XL</button></div><div class="price"><b>'+p.price+' ر.س</b><s>'+p.old+' ر.س</s></div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
 });
 document.getElementById('grid').innerHTML=h||'<p style="text-align:center;grid-column:1/-1;color:#999">ما لقينا منتج بهذا الاسم</p>';
 }
