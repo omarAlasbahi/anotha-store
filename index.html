@@ -27,7 +27,9 @@ header button{background:linear-gradient(135deg,#FF8FAB,#FF5D8F);color:white;bor
 .card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgba(255,175,204,.15);border:1px solid #FFE5EC;position:relative}
 .card .love{position:absolute;top:10px;left:10px;background:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;z-index:2}
 .card .best{position:absolute;top:10px;right:10px;background:#FFC8DD;color:#C9184A;font-size:10px;font-weight:900;padding:4px 9px;border-radius:20px;z-index:2}
-.card .img{height:180px;display:flex;align-items:center;justify-content:center;font-size:72px;background:linear-gradient(135deg,#FFF0F3,#FFD6E0,#E8D5FF)}
+.card .img{height:260px;overflow:hidden;background:#FFF0F3;position:relative}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.card .img .emo{position:absolute;bottom:8px;left:8px;background:rgba(255,255,255,.9);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}
 .card .body{padding:13px}
 .card .tag{font-size:11px;background:#FFF0F3;color:#FF5D8F;padding:4px 10px;border-radius:20px;font-weight:800}
 .card h3{margin:8px 0 4px;font-size:15px;line-height:1.4;color:#3D1F2E}
@@ -111,10 +113,6 @@ footer{text-align:center;padding:20px;color:#C9A0B0;font-size:12px;padding-botto
 <div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFE8D6">👩🏻‍🦰</div><div><b>ريم - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>وصلني بنفس اليوم، والتغليف كأنه هدية، والمقاس مضبوط ومريح</p><span class="product">اشترت: لانجري دانتيل</span></div>
 <div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">🧕</div><div><b>سارة - الظهران</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>كنت مترددة بس تعاملهم راقي، وخصوصيتي محفوظة 100%، أنصح فيهم</p><span class="product">اشترت: بودي شفاف</span></div>
 <div class="revCard"><div class="revTop"><div class="avatar" style="background:#D8F3DC">👱🏻‍♀️</div><div><b>لمى - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>جودة أحسن من اللي توقعتها، والسعر مناسب، برجع اطلب ألوان ثانية</p><span class="product">اشترت: لانجري شبك أحمر</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFECEF">👩🏻‍🦱</div><div><b>أمل - القطيف</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>التوصيل سريع والدفع عند الاستلام ريحني كثير، شكراً أنوثة</p><span class="product">اشترت: لانجري ساتان وردي</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFF3CD">💁🏻‍♀️</div><div><b>جود - الخبر</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أخذت قطعتين وندمت اني ما اخذت أكثر، الخامة ناعمة وما تضايق</p><span class="product">اشترت: بودي دانتيل</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#FFD6E0">👸🏻</div><div><b>حصة - الدمام</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>المقاس فري سايز ومريح مرة، وما يضايق باللبس، صرت زبونة دائمة</p><span class="product">اشترت: بودي شبك أسود</span></div>
-<div class="revCard"><div class="revTop"><div class="avatar" style="background:#E8D5FF">👩🏻‍🎓</div><div><b>دانه - الجبيل</b><small>زبونة موثقة ✅</small></div></div><div class="stars">⭐⭐⭐⭐⭐</div><p>أول مرة اطلب وكنت خايفة، بس طلعوا ثقة، وما حد درى وش طلبت</p><span class="product">اشترت: لانجري شفاف</span></div>
 </div>
 </div>
 
@@ -134,32 +132,30 @@ footer{text-align:center;padding:20px;color:#C9A0B0;font-size:12px;padding-botto
 <footer>متجر أنوثة - الدمام | بودي ولانجري<br>للطلب والاستفسار واتساب: 05xxxxxxxx<br>© 2026 أنوثة 💖 خصوصيتك تهمنا</footer>
 <script>
 let products=[
-{name:'بودي شبك أسود كلاسيك',cat:'بودي شبك',color:'أسود',price:45,old:75,emo:'🖤',colors:['#111827'],desc:'شبك صغير ناعم، مطاطي، مقاس واحد 40 - 75 كيلو',best:true},
-{name:'بودي شبك أحمر',cat:'بودي شبك',color:'أحمر',price:49,old:80,emo:'❤️',colors:['#8B0000'],desc:'شبك أحمر، خامة مطاطية ممتازة',best:false},
-{name:'بودي شبك أبيض',cat:'بودي شبك',color:'أبيض',price:45,old:75,emo:'🤍',colors:['#ffffff'],desc:'شبك أبيض ناعم، خامة أصلية',best:false},
-{name:'بودي شبك وردي',cat:'بودي شبك',color:'وردي',price:45,old:75,emo:'💖',colors:['#fbcfe8'],desc:'شبك وردي، الأكثر طلباً للهدايا',best:true},
-{name:'بودي شفاف أسود',cat:'بودي شفاف',color:'أسود',price:48,old:78,emo:'✨',colors:['#111827'],desc:'شيفون شفاف ناعم، خفيف ومريح',best:true},
-{name:'بودي شفاف أحمر',cat:'بودي شفاف',color:'أحمر',price:50,old:82,emo:'💃',colors:['#8B0000'],desc:'شيفون شفاف أحمر، خامة فاخرة',best:false},
-{name:'بودي شفاف بيج',cat:'بودي شفاف',color:'بيج',price:46,old:76,emo:'🤎',colors:['#e8c39e'],desc:'شيفون بيج طبيعي، ناعم',best:false},
-{name:'بودي شفاف بنفسجي',cat:'بودي شفاف',color:'بنفسجي',price:48,old:78,emo:'💜',colors:['#7c3aed'],desc:'شيفون بنفسجي مميز',best:false},
-{name:'بودي دانتيل أسود',cat:'بودي دانتيل',color:'أسود',price:55,old:90,emo:'🌸',colors:['#111827'],desc:'دانتيل أسود فاخر + شبك ناعم',best:true},
-{name:'بودي دانتيل وردي',cat:'بودي دانتيل',color:'وردي',price:58,old:95,emo:'🌷',colors:['#fbcfe8'],desc:'دانتيل وردي ناعم، تغليف هدية',best:true},
-{name:'بودي دانتيل أحمر',cat:'بودي دانتيل',color:'أحمر',price:58,old:95,emo:'🌹',colors:['#8B0000'],desc:'دانتيل أحمر، خامة فخمة',best:false},
-{name:'لانجري شبك أسود',cat:'لانجري شبك',color:'أسود',price:55,old:95,emo:'🖤',colors:['#111827'],desc:'لانجري شبك قطعتين، خامة مطاطية',best:true},
-{name:'لانجري شبك أحمر',cat:'لانجري شبك',color:'أحمر',price:58,old:98,emo:'❤️',colors:['#8B0000'],desc:'لانجري شبك أحمر، الأكثر طلباً',best:true},
-{name:'لانجري شبك وردي',cat:'لانجري شبك',color:'وردي',price:55,old:95,emo:'💖',colors:['#fbcfe8'],desc:'لانجري شبك وردي ناعم',best:false},
-{name:'لانجري شفاف أسود',cat:'لانجري شفاف',color:'أسود',price:60,old:100,emo:'💎',colors:['#111827'],desc:'لانجري شفاف شيفون أسود، فخم',best:true},
-{name:'لانجري شفاف أبيض',cat:'لانجري شفاف',color:'أبيض',price:60,old:100,emo:'🤍',colors:['#ffffff'],desc:'لانجري شفاف أبيض، ناعم',best:false},
-{name:'لانجري شفاف وردي',cat:'لانجري شفاف',color:'وردي',price:60,old:100,emo:'🎀',colors:['#fbcfe8'],desc:'لانجري شفاف وردي، رومانسي',best:false},
-{name:'لانجري دانتيل أسود',cat:'لانجري دانتيل',color:'أسود',price:65,old:110,emo:'🌸',colors:['#111827'],desc:'لانجري دانتيل أسود فاخر',best:true},
-{name:'لانجري دانتيل أحمر',cat:'لانجري دانتيل',color:'أحمر',price:68,old:115,emo:'🌹',colors:['#8B0000'],desc:'لانجري دانتيل أحمر، أفخم قطعة',best:true},
-{name:'لانجري دانتيل وردي',cat:'لانجري دانتيل',color:'وردي',price:65,old:110,emo:'🌷',colors:['#fbcfe8'],desc:'لانجري دانتيل وردي ناعم',best:false},
-{name:'لانجري ساتان أسود',cat:'لانجري ساتان',color:'أسود',price:70,old:120,emo:'👑',colors:['#111827'],desc:'ساتان أسود ناعم، لمعة فخمة',best:true},
-{name:'لانجري ساتان أحمر',cat:'لانجري ساتان',color:'أحمر',price:72,old:125,emo:'🔴',colors:['#8B0000'],desc:'ساتان أحمر، خامة ثقيلة فاخرة',best:false},
-{name:'لانجري ساتان وردي',cat:'لانجري ساتان',color:'وردي',price:70,old:120,emo:'💗',colors:['#fbcfe8'],desc:'ساتان وردي ناعم، مريح',best:false},
-{name:'لانجري ساتان بنفسجي',cat:'لانجري ساتان',color:'بنفسجي',price:70,old:120,emo:'💜',colors:['#7c3aed'],desc:'ساتان بنفسجي مميز',best:false},
-{name:'بودي شبك - عرض قطعتين',cat:'بودي شبك',color:'أسود',price:79,old:140,emo:'🎁',colors:['#111827','#8B0000'],desc:'عرض: قطعتين بسعر خاص، اختاري لونين',best:true},
-{name:'لانجري - عرض قطعتين',cat:'لانجري شبك',color:'أسود',price:99,old:180,emo:'🎁',colors:['#111827','#fbcfe8'],desc:'عرض لانجري: قطعتين، وفرّي 81 ر.س',best:true},
+{name:'بودي شبك أسود كلاسيك',cat:'بودي شبك',color:'أسود',price:45,old:75,emo:'🖤',img:'p1.jpg',colors:['#111827'],desc:'شبك صغير ناعم، مطاطي، مقاس واحد 40 - 75 كيلو',best:true},
+{name:'بودي شبك أحمر',cat:'بودي شبك',color:'أحمر',price:49,old:80,emo:'❤️',img:'p1.jpg',colors:['#8B0000'],desc:'شبك أحمر، خامة مطاطية ممتازة',best:false},
+{name:'بودي شبك أبيض',cat:'بودي شبك',color:'أبيض',price:45,old:75,emo:'🤍',img:'p1.jpg',colors:['#ffffff'],desc:'شبك أبيض ناعم، خامة أصلية',best:false},
+{name:'بودي شبك وردي',cat:'بودي شبك',color:'وردي',price:45,old:75,emo:'💖',img:'p1.jpg',colors:['#fbcfe8'],desc:'شبك وردي، الأكثر طلباً للهدايا',best:true},
+{name:'بودي شفاف أسود',cat:'بودي شفاف',color:'أسود',price:48,old:78,emo:'✨',img:'p2.jpg',colors:['#111827'],desc:'شيفون شفاف ناعم، خفيف ومريح',best:true},
+{name:'بودي شفاف أحمر',cat:'بودي شفاف',color:'أحمر',price:50,old:82,emo:'💃',img:'p2.jpg',colors:['#8B0000'],desc:'شيفون شفاف أحمر، خامة فاخرة',best:false},
+{name:'بودي شفاف بيج',cat:'بودي شفاف',color:'بيج',price:46,old:76,emo:'🤎',img:'p2.jpg',colors:['#e8c39e'],desc:'شيفون بيج طبيعي، ناعم',best:false},
+{name:'بودي شفاف بنفسجي',cat:'بودي شفاف',color:'بنفسجي',price:48,old:78,emo:'💜',img:'p2.jpg',colors:['#7c3aed'],desc:'شيفون بنفسجي مميز',best:false},
+{name:'بودي دانتيل أسود',cat:'بودي دانتيل',color:'أسود',price:55,old:90,emo:'🌸',img:'p3.jpg',colors:['#111827'],desc:'دانتيل أسود فاخر + شبك ناعم',best:true},
+{name:'بودي دانتيل وردي',cat:'بودي دانتيل',color:'وردي',price:58,old:95,emo:'🌷',img:'p3.jpg',colors:['#fbcfe8'],desc:'دانتيل وردي ناعم، تغليف هدية',best:true},
+{name:'بودي دانتيل أحمر',cat:'بودي دانتيل',color:'أحمر',price:58,old:95,emo:'🌹',img:'p3.jpg',colors:['#8B0000'],desc:'دانتيل أحمر، خامة فخمة',best:false},
+{name:'لانجري شبك أسود',cat:'لانجري شبك',color:'أسود',price:55,old:95,emo:'🖤',img:'p1.jpg',colors:['#111827'],desc:'لانجري شبك قطعتين، خامة مطاطية',best:true},
+{name:'لانجري شبك أحمر',cat:'لانجري شبك',color:'أحمر',price:58,old:98,emo:'❤️',img:'p1.jpg',colors:['#8B0000'],desc:'لانجري شبك أحمر، الأكثر طلباً',best:true},
+{name:'لانجري شبك وردي',cat:'لانجري شبك',color:'وردي',price:55,old:95,emo:'💖',img:'p1.jpg',colors:['#fbcfe8'],desc:'لانجري شبك وردي ناعم',best:false},
+{name:'لانجري شفاف أسود',cat:'لانجري شفاف',color:'أسود',price:60,old:100,emo:'💎',img:'p2.jpg',colors:['#111827'],desc:'لانجري شفاف شيفون أسود، فخم',best:true},
+{name:'لانجري شفاف أبيض',cat:'لانجري شفاف',color:'أبيض',price:60,old:100,emo:'🤍',img:'p2.jpg',colors:['#ffffff'],desc:'لانجري شفاف أبيض، ناعم',best:false},
+{name:'لانجري شفاف وردي',cat:'لانجري شفاف',color:'وردي',price:60,old:100,emo:'🎀',img:'p2.jpg',colors:['#fbcfe8'],desc:'لانجري شفاف وردي، رومانسي',best:false},
+{name:'لانجري دانتيل أسود',cat:'لانجري دانتيل',color:'أسود',price:65,old:110,emo:'🌸',img:'p3.jpg',colors:['#111827'],desc:'لانجري دانتيل أسود فاخر',best:true},
+{name:'لانجري دانتيل أحمر',cat:'لانجري دانتيل',color:'أحمر',price:68,old:115,emo:'🌹',img:'p3.jpg',colors:['#8B0000'],desc:'لانجري دانتيل أحمر، أفخم قطعة',best:true},
+{name:'لانجري دانتيل وردي',cat:'لانجري دانتيل',color:'وردي',price:65,old:110,emo:'🌷',img:'p3.jpg',colors:['#fbcfe8'],desc:'لانجري دانتيل وردي ناعم',best:false},
+{name:'لانجري ساتان أسود',cat:'لانجري ساتان',color:'أسود',price:70,old:120,emo:'👑',img:'p1.jpg',colors:['#111827'],desc:'ساتان أسود ناعم، لمعة فخمة',best:true},
+{name:'لانجري ساتان أحمر',cat:'لانجري ساتان',color:'أحمر',price:72,old:125,emo:'🔴',img:'p1.jpg',colors:['#8B0000'],desc:'ساتان أحمر، خامة ثقيلة فاخرة',best:false},
+{name:'لانجري ساتان وردي',cat:'لانجري ساتان',color:'وردي',price:70,old:120,emo:'💗',img:'p2.jpg',colors:['#fbcfe8'],desc:'ساتان وردي ناعم، مريح',best:false},
+{name:'لانجري ساتان بنفسجي',cat:'لانجري ساتان',color:'بنفسجي',price:70,old:120,emo:'💜',img:'p3.jpg',colors:['#7c3aed'],desc:'ساتان بنفسجي مميز',best:false},
 ];
 let cart=[]; let currentCat='all'; let currentColor='all';
 function setCat(c,el){ currentCat=c; document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active')); el.classList.add('active'); render(); }
@@ -173,7 +169,7 @@ if(currentColor!=='all' && p.color!==currentColor) return;
 if(q && !p.name.toLowerCase().includes(q) && !p.cat.includes(q) && !p.color.includes(q)) return;
 let colorDots=p.colors.map(c=>'<span style="background:'+c+'"></span>').join('');
 let off=Math.round((1-p.price/p.old)*100);
-h+='<div class="card"><div class="love">🤍</div>'+(p.best?'<div class="best">الأكثر طلباً 🔥</div>':'')+'<div class="img">'+p.emo+'</div><div class="body"><span class="tag">'+p.cat+' • '+p.color+'</span><h3>'+p.name+'</h3><div class="stars">⭐⭐⭐⭐⭐ (128)</div><p>'+p.desc+'</p><div class="colors">'+colorDots+'</div><div class="price"><b>'+p.price+' ر.س</b><span><s>'+p.old+' ر.س</s> <span class="off">-'+off+'%</span></span></div><div style="font-size:11px;color:#A17A8A;margin-bottom:8px">📏 فري سايز: 40 - 75 كيلو</div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
+h+='<div class="card"><div class="love">🤍</div>'+(p.best?'<div class="best">الأكثر طلباً 🔥</div>':'')+'<div class="img"><img src="'+p.img+'" alt="'+p.name+'" onerror="this.style.display=\'none\'"><span class="emo">'+p.emo+'</span></div><div class="body"><span class="tag">'+p.cat+' • '+p.color+'</span><h3>'+p.name+'</h3><div class="stars">⭐⭐⭐⭐⭐ (128)</div><p>'+p.desc+'</p><div class="colors">'+colorDots+'</div><div class="price"><b>'+p.price+' ر.س</b><span><s>'+p.old+' ر.س</s> <span class="off">-'+off+'%</span></span></div><div style="font-size:11px;color:#A17A8A;margin-bottom:8px">📏 فري سايز: 40 - 75 كيلو</div><button class="addbtn" onclick="addToCart('+i+',this)">🛒 أضيفي للسلة</button></div></div>';
 });
 document.getElementById('grid').innerHTML=h||'<p style="text-align:center;grid-column:1/-1;color:#999">ما لقينا منتج بهذا اللون / النوع</p>';
 }
